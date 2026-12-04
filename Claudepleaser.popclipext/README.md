@@ -9,8 +9,8 @@ A PopClip extension that enhances your selected text using Claude. Select text, 
 | Action | What It Does |
 |--------|--------------|
 | **Improve Writing** | Enhance clarity and flow while preserving your voice |
-| **Spelling & Grammar** | Fix errors without changing your style |
-| **Make Longer** | Expand with relevant detail and examples |
+| **Fix Spelling & Grammar** | Fix errors without changing your style |
+| **Make Longer** | Spell out what your text already says, without adding facts it doesn't |
 | **Make Shorter** | Condense to essential points |
 | **Summarize** | Extract key points and action items |
 | **Translate** | Translate into any language you add, preserving your tone and slang |
@@ -48,7 +48,7 @@ Powered by Claude. Pick the tradeoff you want in settings.
 | Smarter | `smart` | `claude-sonnet-5-5` | Oct 2026 |
 | Faster | `fast` | `claude-haiku-5-5` | Oct 2026 |
 
-**Smarter** (default) is the better writer — use it for rewriting, expanding, and summarizing. **Faster** is quicker and costs a small fraction as much, which suits quick spelling and grammar passes.
+**Smarter** (default) is the better writer and the more reliable choice for everyday use. **Faster** is quicker and costs a small fraction as much; it handles quick spelling and grammar passes well, but follows instructions less closely on longer rewrites.
 
 ## Requirements
 
@@ -84,7 +84,7 @@ Selection size is capped per action so an accidental Select All can't run up a l
 result never gets cut off mid-sentence: 8,000 characters for Make Longer, roughly 12,300 for Translate,
 16,000 for Improve Writing and Spelling & Grammar, 32,000 for Make Shorter, 50,000 for Summarize.
 
-Usage is billed to your own Anthropic account. Typical actions run a few hundred tokens, so ordinary use costs cents per month.
+Usage is billed to your own Anthropic account. A typical action uses about 1,000 to 2,000 tokens, most of them the instructions sent with every request, so ordinary use costs cents per month.
 
 ## Usage
 

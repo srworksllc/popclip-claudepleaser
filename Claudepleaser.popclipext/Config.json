@@ -71,7 +71,7 @@
     },
     {
       "identifier": "enable-spelling-grammar",
-      "label": "Spelling & Grammar",
+      "label": "Fix Spelling & Grammar",
       "type": "boolean",
       "defaultValue": true,
       "inset": true
